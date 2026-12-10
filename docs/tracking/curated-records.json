@@ -1117,6 +1117,22 @@
       ],
       "outcome": "Conditional reconstruction interpretation contradicted; no K4 run",
       "basis": "Independent K3-only prefix comparisons under one recorded orientation; the combined layout is a solver reconstruction, not an authenticated working sheet."
+    },
+    "LOG-28B950D521": {
+      "title": "S31 \u2014 dihedral Fibonacci inherited exclusion (not a K4 run)",
+      "categories": [
+        "documentation and scope audit"
+      ],
+      "outcome": "All 676 exact S31 seeds excluded by two retained scopes; no new K4 run",
+      "basis": "Exact containment in retained negatives, with independent proof and synthetic group-state controls; no new target run."
+    },
+    "LOG-90185AE686": {
+      "title": "B16 \u2014 Stern sequence inherited exclusion (not a K4 run)",
+      "categories": [
+        "documentation and scope audit"
+      ],
+      "outcome": "All 97 exact offsets excluded by a retained parity contradiction; no new K4 run",
+      "basis": "Exact parity implication and independent scope review; no offset enumeration on K4."
     }
   }
 }

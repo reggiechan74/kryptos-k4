@@ -230,7 +230,7 @@ Each entry separates tested bounds from untested scope, missing inputs and the n
 - Status: analytical exclusion
 - Mechanism: A fixed homogeneous/affine multi-lag modular key generator.
 - Evidence: [source or scoped prior review](AUTONOMOUS-RECURRENCE-FINDINGS.md); historical availability or user proposal does not establish creator use.
-- Tested scope: All 20 order-2..6 structures inconsistent on first crib; parity certificates and field ranks retained.
+- Tested scope: All 20 order-2..6 structures inconsistent on first crib; parity certificates and field ranks retained. The [S31 inherited exclusion](s31-dihedral-inherited-exclusion-v1/README.md) covers all 676 exact seeds under two retained scopes. The [B16 inherited exclusion](b16-stern-inherited-exclusion-v1/README.md) covers all fixed offsets by the retained order-3 parity contradiction. Neither is a new target run.
 - Untested scope: Nonlinear or other independently specified generators.
 - Missing inputs: A new, independently justified finite specification outside completed coverage.
 - Next discriminating test: Audit exact overlap first; test only a materially distinct frozen model with planted controls and non-fit checks.

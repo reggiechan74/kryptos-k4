@@ -57,7 +57,7 @@
       "Status": "analytical exclusion",
       "Mechanism": "A fixed homogeneous/affine multi-lag modular key generator.",
       "Evidence": "[source or scoped prior review](AUTONOMOUS-RECURRENCE-FINDINGS.md); historical availability or user proposal does not establish creator use.",
-      "Tested scope": "All 20 order-2..6 structures inconsistent on first crib; parity certificates and field ranks retained.",
+      "Tested scope": "All 20 order-2..6 structures inconsistent on first crib; parity certificates and field ranks retained. The [S31 inherited exclusion](s31-dihedral-inherited-exclusion-v1/README.md) covers all 676 exact seeds under two retained scopes. The [B16 inherited exclusion](b16-stern-inherited-exclusion-v1/README.md) covers all fixed offsets by the retained order-3 parity contradiction. Neither is a new target run.",
       "Untested scope": "Nonlinear or other independently specified generators.",
       "Missing inputs": "A new, independently justified finite specification outside completed coverage.",
       "Next discriminating test": "Audit exact overlap first; test only a materially distinct frozen model with planted controls and non-fit checks.",
@@ -5951,6 +5951,54 @@
       ],
       "receipt_paths": [],
       "original_entry": "**10 December 2026 — conditional reconstruction audit, not a K4 target run.** [Report, source pins, and reproducible comparison](combined-sheet-third-clockwise-turn-v1/README.md). Under the stipulated 14 × 31 full-sheet registration, one further clockwise turn puts E at position 4 instead of the known K3 Y. Direct coordinate checks and the pinned K3-only readback agree; the conclusion does not depend on any suffix assignment. The chart is a solver reconstruction, not an authenticated working sheet.\n\n**Lesson / next:** use known-prefix conflicts before any suffix computation. Retain this negative only for the stated layout and operation; do not sweep variants without new creator-side registration evidence. No change to the three target-tested and 97 target-unrun proposals or to the P2–P6 and C02 gates."
+    },
+    {
+      "record_id": "LOG-28B950D521",
+      "experiment_ids": [],
+      "title": "S31 — dihedral Fibonacci inherited exclusion (not a K4 run)",
+      "categories": [
+        "documentation and scope audit"
+      ],
+      "outcome": "All 676 exact S31 seeds excluded by two retained scopes; no new K4 run",
+      "classification_basis": "Exact containment in retained negatives, with independent proof and synthetic group-state controls; no new target run.",
+      "source": "research/EXPERIMENTS.md",
+      "recorded_date_statement": null,
+      "date_only": {
+        "date": "2026-12-10",
+        "precision": "day",
+        "source": "opening prose",
+        "not_a_run_timestamp": true
+      },
+      "timestamps": [],
+      "links": [
+        "research/s31-dihedral-inherited-exclusion-v1/README.md"
+      ],
+      "receipt_paths": [],
+      "original_entry": "**10 December 2026 — analytic reuse of retained negatives, not a target run.** [Proof and pinned scope](s31-dihedral-inherited-exclusion-v1/README.md). The zero-reflection 169 seeds imply the retained homogeneous AZ order-2 contradiction over F13. The other 507 imply an unrestricted AZ-additive period-six key, already excluded. Independent group-state implementations agreed on all 676 synthetic seed controls. No archived target command was rerun.\n\n**Lesson / next:** retire only the exact planned computation. No change to original drafts, the three target-tested and 97 target-unrun tally, C02, or P2–P6 gates."
+    },
+    {
+      "record_id": "LOG-90185AE686",
+      "experiment_ids": [],
+      "title": "B16 — Stern sequence inherited exclusion (not a K4 run)",
+      "categories": [
+        "documentation and scope audit"
+      ],
+      "outcome": "All 97 exact offsets excluded by a retained parity contradiction; no new K4 run",
+      "classification_basis": "Exact parity implication and independent scope review; no offset enumeration on K4.",
+      "source": "research/EXPERIMENTS.md",
+      "recorded_date_statement": null,
+      "date_only": {
+        "date": "2026-12-10",
+        "precision": "day",
+        "source": "opening prose",
+        "not_a_run_timestamp": true
+      },
+      "timestamps": [],
+      "links": [
+        "research/b16-stern-inherited-exclusion-v1/README.md"
+      ],
+      "receipt_paths": [],
+      "original_entry": "**10 December 2026 — analytic reuse of retained negatives, not a target run.** [Proof and pinned scope](b16-stern-inherited-exclusion-v1/README.md). The parity stream repeats every three positions at every allowed offset. Same-position AZ addition modulo 26 preserves key parity, so every offset falls under the retained zero-constant order-3 F2 inconsistency. No archived target command was rerun.\n\n**Lesson / next:** retire only the exact planned computation. No change to original drafts, the three target-tested and 97 target-unrun tally, C02, or P2–P6 gates."
     }
   ],
   "receipts": [

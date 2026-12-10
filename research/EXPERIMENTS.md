@@ -1584,3 +1584,16 @@ The public six-file packet contains paraphrases, exclusions, metadata and static
 **10 December 2026 — conditional reconstruction audit, not a K4 target run.** [Report, source pins, and reproducible comparison](combined-sheet-third-clockwise-turn-v1/README.md). Under the stipulated 14 × 31 full-sheet registration, one further clockwise turn puts E at position 4 instead of the known K3 Y. Direct coordinate checks and the pinned K3-only readback agree; the conclusion does not depend on any suffix assignment. The chart is a solver reconstruction, not an authenticated working sheet.
 
 **Lesson / next:** use known-prefix conflicts before any suffix computation. Retain this negative only for the stated layout and operation; do not sweep variants without new creator-side registration evidence. No change to the three target-tested and 97 target-unrun proposals or to the P2–P6 and C02 gates.
+
+## S31 — dihedral Fibonacci inherited exclusion (not a K4 run)
+
+**10 December 2026 — analytic reuse of retained negatives, not a target run.** [Proof and pinned scope](s31-dihedral-inherited-exclusion-v1/README.md). The zero-reflection 169 seeds imply the retained homogeneous AZ order-2 contradiction over F13. The other 507 imply an unrestricted AZ-additive period-six key, already excluded. Independent group-state implementations agreed on all 676 synthetic seed controls. No archived target command was rerun.
+
+**Lesson / next:** retire only the exact planned computation. No change to original drafts, the three target-tested and 97 target-unrun tally, C02, or P2–P6 gates.
+
+
+## B16 — Stern sequence inherited exclusion (not a K4 run)
+
+**10 December 2026 — analytic reuse of retained negatives, not a target run.** [Proof and pinned scope](b16-stern-inherited-exclusion-v1/README.md). The parity stream repeats every three positions at every allowed offset. Same-position AZ addition modulo 26 preserves key parity, so every offset falls under the retained zero-constant order-3 F2 inconsistency. No archived target command was rerun.
+
+**Lesson / next:** retire only the exact planned computation. No change to original drafts, the three target-tested and 97 target-unrun tally, C02, or P2–P6 gates.
