@@ -1578,3 +1578,9 @@ No pilot, target command, numerical result, completed-experiment receipt, fresh 
 The public six-file packet contains paraphrases, exclusions, metadata and static review, not full third-party source snapshots. Independent review corrected a paraphrase before sealing; no source instruction or historical reconstruction is asserted by that acceptance. Packet hashes authenticate this version, not all linked live webpages. No P2 mappings, recipes, synthetic experiment, cryptanalysis or target evaluation occurred; no run time or result count is invented.
 
 **Next:** retain identical sealed bytes for any later independently governed P2; its coding manual and subsequent stages remain pending and no further stage is started/authorized. All 73 family bodies and original 100 draft specifications remain unchanged; three proposals target-tested, 97 target-unrun. C02 remains untested with operational gates pending. Publication closes only the completed P1 inventory loop.
+
+## Combined 14×31 reconstruction — third clockwise turn conditional negative (not a K4 run)
+
+**10 December 2026 — conditional reconstruction audit, not a K4 target run.** [Report, source pins, and reproducible comparison](combined-sheet-third-clockwise-turn-v1/README.md). Under the stipulated 14 × 31 full-sheet registration, one further clockwise turn puts E at position 4 instead of the known K3 Y. Direct coordinate checks and the pinned K3-only readback agree; the conclusion does not depend on any suffix assignment. The chart is a solver reconstruction, not an authenticated working sheet.
+
+**Lesson / next:** use known-prefix conflicts before any suffix computation. Retain this negative only for the stated layout and operation; do not sweep variants without new creator-side registration evidence. No change to the three target-tested and 97 target-unrun proposals or to the P2–P6 and C02 gates.
