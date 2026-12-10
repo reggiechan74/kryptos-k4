@@ -1597,3 +1597,9 @@ The public six-file packet contains paraphrases, exclusions, metadata and static
 **10 December 2026 — analytic reuse of retained negatives, not a target run.** [Proof and pinned scope](b16-stern-inherited-exclusion-v1/README.md). The parity stream repeats every three positions at every allowed offset. Same-position AZ addition modulo 26 preserves key parity, so every offset falls under the retained zero-constant order-3 F2 inconsistency. No archived target command was rerun.
 
 **Lesson / next:** retire only the exact planned computation. No change to original drafts, the three target-tested and 97 target-unrun tally, C02, or P2–P6 gates.
+
+## S05 — hysteretic multiplier inherited exclusion (not a K4 run)
+
+- Date: 2026-12-10 UTC; documentation and scope audit.
+- [Proof and synthetic controls](s05-hysteresis-inherited-exclusion-v1/README.md): both state multipliers preserve the same symbol parity plus a fixed offset, so the retained same-AZ parity contradictions cover both starting states and all 26 offsets.
+- No K4 input, target execution or replay. The annex remains three target tests, 97 target-unrun.

@@ -2872,3 +2872,19 @@ Source: [canonical experiment log](../../research/EXPERIMENTS.md).
 **Lesson / next:** retire only the exact planned computation. No change to original drafts, the three target-tested and 97 target-unrun tally, C02, or P2–P6 gates.
 
 Related files: [research/b16-stern-inherited-exclusion-v1/README.md](../../research/b16-stern-inherited-exclusion-v1/README.md).
+
+## LOG-44526EBB4B
+
+**S05 — hysteretic multiplier inherited exclusion (not a K4 run)**
+
+Exact run start/end unknown; date-only record: 2026-12-10 (date statement; not a run timestamp); original date statement: 2026-12-10 UTC; documentation and scope audit.
+
+Type: documentation and scope audit. Outcome: All 52 exact S05 parameter descriptions excluded by retained AZ parity evidence; no new K4 run
+
+Source: [canonical experiment log](../../research/EXPERIMENTS.md).
+
+- Date: 2026-12-10 UTC; documentation and scope audit.
+- [Proof and synthetic controls](../../research/s05-hysteresis-inherited-exclusion-v1/README.md): both state multipliers preserve the same symbol parity plus a fixed offset, so the retained same-AZ parity contradictions cover both starting states and all 26 offsets.
+- No K4 input, target execution or replay. The annex remains three target tests, 97 target-unrun.
+
+Related files: [research/s05-hysteresis-inherited-exclusion-v1/README.md](../../research/s05-hysteresis-inherited-exclusion-v1/README.md).

@@ -1133,6 +1133,14 @@
       ],
       "outcome": "All 97 exact offsets excluded by a retained parity contradiction; no new K4 run",
       "basis": "Exact parity implication and independent scope review; no offset enumeration on K4."
+    },
+    "LOG-44526EBB4B": {
+      "title": "S05 \u2014 hysteretic multiplier inherited exclusion (not a K4 run)",
+      "categories": [
+        "documentation and scope audit"
+      ],
+      "outcome": "All 52 exact S05 parameter descriptions excluded by retained AZ parity evidence; no new K4 run",
+      "basis": "Exact common parity projection, with synthetic checks and independent verification; no target replay."
     }
   }
 }
