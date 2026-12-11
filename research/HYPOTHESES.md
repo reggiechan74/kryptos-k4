@@ -7,6 +7,8 @@
 <a id="working-to-do-list-and-current-status--31-october-2026"></a>
 ## Current state
 
+**Current lead (11 December 2026): treat K4 as an instruction puzzle before treating it as a cipher.** Use the [puzzle-first instruction workstream](puzzle-instruction-discovery-v1/README.md) to identify what the work tells a solver to do, on which object and in what order, before looking at output. Start with independently sourced wording, physical features or construction records; separate instructions from narrative and from interpretation after decoding. Use earlier cipher negatives as guardrails, not as the next work queue. The [first clue card](puzzle-instruction-discovery-v1/CARTER-CORNER-CARD.md) records a concrete aperture reading and why its K4 object and viewing face are not established. Existing admission and prior-art gates still apply. No fresh target run.
+
 Reconciled **1 November 2026**. **K4 remains unsolved here; the ongoing research goal is active.** Study064 and the fixed sparse ciphertext-equality residual R are closed at their tested bounds. Both R mode checks returned independently verified EMPTY. C20’s exact seven-phase composite, E01’s fixed bank and E02’s fixed reference-cursor model are also closed negative; neither broader feedback nor graph families are eliminated, and no next target is admitted.
 
 | Area | Current conclusion | Evidence / limit |

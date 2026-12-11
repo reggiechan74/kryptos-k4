@@ -2,6 +2,8 @@
 
 **Family:** H-PUZZLE-INSTRUCTION-DISCOVERY. **Plan:** PUZZLE-INSTRUCTION-001. **State:** pending/design, not run. **Purpose:** cover remaining instruction-discovery work without repeating known puzzle-themed cipher sweeps. This is a separate research addition, not a renumbering of the original 100 proposals. The canonical ledger's single queue determines scheduling; this document does not grant a target run.
 
+**Current lead (11 December 2026):** Start with one documented clue and one action a person could choose before seeing any letters. Ask what the clue refers to before deciding how to decode it. A matched wrong-object or wrong-face control must fail the same instruction for a reason independent of plaintext. [Card 01: Carter corner breach](CARTER-CORNER-CARD.md) is an initial source comparison, not a completed P2 audit or a test.
+
 ### Question and competing outcomes
 
 Can a finite, independently sourced collection of K1–K3 wording, confirmed anomalies, construction/layout observations and material context specify a short ordered operation recipe *before* inspecting K4 output? Distinguish:
