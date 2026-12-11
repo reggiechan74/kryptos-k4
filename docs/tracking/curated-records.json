@@ -1149,6 +1149,22 @@
       ],
       "outcome": "12 exact even parameters excluded by retained AZ parity evidence; 13 odd unresolved; no K4 run",
       "basis": "Exact partial inheritance with independently checked synthetic coordinate oracle; no target evaluation or replay."
+    },
+    "LOG-2B25F4F35F": {
+      "title": "S24 \u2014 rational pair scattering complete inherited exclusion (not a K4 run)",
+      "categories": [
+        "documentation and scope audit"
+      ],
+      "outcome": "All 25 S24 parameters excluded by the stored same-origin AZ parity certificate; no K4 run",
+      "basis": "Stored witness arrays resolve the previously open odd subset independently of its partial proof; no target replay."
+    },
+    "LOG-9906CD0244": {
+      "title": "S30 \u2014 projective short-period partial inherited exclusion (not a K4 run)",
+      "categories": [
+        "documentation and scope audit"
+      ],
+      "outcome": "2,439,750 descriptions excluded by retained AZ periods 1\u201326; 13,310,500 unclassified; no K4 run",
+      "basis": "Bounded projective count independently agreed with the full finite-state permutation count, with no target data."
     }
   }
 }

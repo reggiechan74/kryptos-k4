@@ -6047,6 +6047,54 @@
       ],
       "receipt_paths": [],
       "original_entry": "- Date: 2026-12-11 UTC; documentation and scope audit.\n- [Proof and synthetic checks](s24-adler-partial-inherited-exclusion-v1/README.md): both branches yield a fixed AZ parity swap for even parameters, so a retained same-origin contradiction excludes all 12. The 13 odd parameters require independent branch or output-bit evidence and remain unresolved.\n- No K4 input, target execution, or archived replay; no change to the original annex tally."
+    },
+    {
+      "record_id": "LOG-2B25F4F35F",
+      "experiment_ids": [],
+      "title": "S24 — rational pair scattering complete inherited exclusion (not a K4 run)",
+      "categories": [
+        "documentation and scope audit"
+      ],
+      "outcome": "All 25 S24 parameters excluded by the stored same-origin AZ parity certificate; no K4 run",
+      "classification_basis": "Stored witness arrays resolve the previously open odd subset independently of its partial proof; no target replay.",
+      "source": "research/EXPERIMENTS.md",
+      "recorded_date_statement": "2026-12-11 UTC; documentation and scope audit.",
+      "date_only": {
+        "date": "2026-12-11",
+        "precision": "day",
+        "source": "date statement",
+        "not_a_run_timestamp": true
+      },
+      "timestamps": [],
+      "links": [
+        "research/s24-adler-complete-inherited-exclusion-v1/README.md"
+      ],
+      "receipt_paths": [],
+      "original_entry": "- Date: 2026-12-11 UTC; documentation and scope audit.\n- [Proof and bounds](s24-adler-complete-inherited-exclusion-v1/README.md): All 25 S24 parameters excluded by the stored same-origin AZ parity certificate; no K4 run.\n- Stored witness arrays resolve the previously open odd subset independently of its partial proof; no target replay. The annex target tally does not change."
+    },
+    {
+      "record_id": "LOG-9906CD0244",
+      "experiment_ids": [],
+      "title": "S30 — projective short-period partial inherited exclusion (not a K4 run)",
+      "categories": [
+        "documentation and scope audit"
+      ],
+      "outcome": "2,439,750 descriptions excluded by retained AZ periods 1–26; 13,310,500 unclassified; no K4 run",
+      "classification_basis": "Bounded projective count independently agreed with the full finite-state permutation count, with no target data.",
+      "source": "research/EXPERIMENTS.md",
+      "recorded_date_statement": "2026-12-11 UTC; documentation and scope audit.",
+      "date_only": {
+        "date": "2026-12-11",
+        "precision": "day",
+        "source": "date statement",
+        "not_a_run_timestamp": true
+      },
+      "timestamps": [],
+      "links": [
+        "research/s30-projective-short-period-exclusion-v1/README.md"
+      ],
+      "receipt_paths": [],
+      "original_entry": "- Date: 2026-12-11 UTC; documentation and scope audit.\n- [Proof and bounds](s30-projective-short-period-exclusion-v1/README.md): 2,439,750 descriptions excluded by retained AZ periods 1–26; 13,310,500 unclassified; no K4 run.\n- Bounded projective count independently agreed with the full finite-state permutation count, with no target data. The annex target tally does not change."
     }
   ],
   "receipts": [

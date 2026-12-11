@@ -1609,3 +1609,15 @@ The public six-file packet contains paraphrases, exclusions, metadata and static
 - Date: 2026-12-11 UTC; documentation and scope audit.
 - [Proof and synthetic checks](s24-adler-partial-inherited-exclusion-v1/README.md): both branches yield a fixed AZ parity swap for even parameters, so a retained same-origin contradiction excludes all 12. The 13 odd parameters require independent branch or output-bit evidence and remain unresolved.
 - No K4 input, target execution, or archived replay; no change to the original annex tally.
+
+## S24 — rational pair scattering complete inherited exclusion (not a K4 run)
+
+- Date: 2026-12-11 UTC; documentation and scope audit.
+- [Proof and bounds](s24-adler-complete-inherited-exclusion-v1/README.md): All 25 S24 parameters excluded by the stored same-origin AZ parity certificate; no K4 run.
+- Stored witness arrays resolve the previously open odd subset independently of its partial proof; no target replay. The annex target tally does not change.
+
+## S30 — projective short-period partial inherited exclusion (not a K4 run)
+
+- Date: 2026-12-11 UTC; documentation and scope audit.
+- [Proof and bounds](s30-projective-short-period-exclusion-v1/README.md): 2,439,750 descriptions excluded by retained AZ periods 1–26; 13,310,500 unclassified; no K4 run.
+- Bounded projective count independently agreed with the full finite-state permutation count, with no target data. The annex target tally does not change.

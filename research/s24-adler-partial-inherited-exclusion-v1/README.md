@@ -1,5 +1,7 @@
 # S24: the retained AZ parity contradiction excludes the 12 even parameters
 
+**Superseded disposition:** The [complete inherited exclusion](../s24-adler-complete-inherited-exclusion-v1/README.md) resolves the 13 previously open odd parameters from the stored witness classification. This page retains the original partial proof and controls.
+
 **Disposition: partial inherited exclusion.** As of 2026-12-11 UTC, the 12 even parameters of the exact [S24 / N100-024 proposal](https://github.com/reggiechan74/kryptos-k4/blob/c8d15005386ae0534d76eba9dbc066ebf4f6aec4/research/next-100-hypotheses-20261101/structural.md#n100-024) are excluded by a retained parity witness. The 13 odd parameters are unresolved, not shown compatible. No K4 target test or archived replay was performed.
 
 The frozen draft (blob `63f2a4be83242e16bb600dd4272def0d7438765e`) takes fixed AZ ranks in `Z26`, with 48 disjoint adjacent pairs beginning at the first symbol and the final singleton passed unchanged. For input pair `(x,y)`, put `s=x+y mod 26`. If `s` is invertible, the output is `(y+d/s, x−d/s)` modulo 26; otherwise it is `(y,x)`. The sole parameter is `d=1..25`. The pair sum is conserved, so both applications use the same branch and the same correction, making the map an involution.

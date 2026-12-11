@@ -2904,3 +2904,35 @@ Source: [canonical experiment log](../../research/EXPERIMENTS.md).
 - No K4 input, target execution, or archived replay; no change to the original annex tally.
 
 Related files: [research/s24-adler-partial-inherited-exclusion-v1/README.md](../../research/s24-adler-partial-inherited-exclusion-v1/README.md).
+
+## LOG-2B25F4F35F
+
+**S24 — rational pair scattering complete inherited exclusion (not a K4 run)**
+
+Exact run start/end unknown; date-only record: 2026-12-11 (date statement; not a run timestamp); original date statement: 2026-12-11 UTC; documentation and scope audit.
+
+Type: documentation and scope audit. Outcome: All 25 S24 parameters excluded by the stored same-origin AZ parity certificate; no K4 run
+
+Source: [canonical experiment log](../../research/EXPERIMENTS.md).
+
+- Date: 2026-12-11 UTC; documentation and scope audit.
+- [Proof and bounds](../../research/s24-adler-complete-inherited-exclusion-v1/README.md): All 25 S24 parameters excluded by the stored same-origin AZ parity certificate; no K4 run.
+- Stored witness arrays resolve the previously open odd subset independently of its partial proof; no target replay. The annex target tally does not change.
+
+Related files: [research/s24-adler-complete-inherited-exclusion-v1/README.md](../../research/s24-adler-complete-inherited-exclusion-v1/README.md).
+
+## LOG-9906CD0244
+
+**S30 — projective short-period partial inherited exclusion (not a K4 run)**
+
+Exact run start/end unknown; date-only record: 2026-12-11 (date statement; not a run timestamp); original date statement: 2026-12-11 UTC; documentation and scope audit.
+
+Type: documentation and scope audit. Outcome: 2,439,750 descriptions excluded by retained AZ periods 1–26; 13,310,500 unclassified; no K4 run
+
+Source: [canonical experiment log](../../research/EXPERIMENTS.md).
+
+- Date: 2026-12-11 UTC; documentation and scope audit.
+- [Proof and bounds](../../research/s30-projective-short-period-exclusion-v1/README.md): 2,439,750 descriptions excluded by retained AZ periods 1–26; 13,310,500 unclassified; no K4 run.
+- Bounded projective count independently agreed with the full finite-state permutation count, with no target data. The annex target tally does not change.
+
+Related files: [research/s30-projective-short-period-exclusion-v1/README.md](../../research/s30-projective-short-period-exclusion-v1/README.md).
