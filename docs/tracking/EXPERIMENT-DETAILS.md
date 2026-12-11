@@ -2936,3 +2936,35 @@ Source: [canonical experiment log](../../research/EXPERIMENTS.md).
 - Bounded projective count independently agreed with the full finite-state permutation count, with no target data. The annex target tally does not change.
 
 Related files: [research/s30-projective-short-period-exclusion-v1/README.md](../../research/s30-projective-short-period-exclusion-v1/README.md).
+
+## LOG-C8675C84C5
+
+**S17 — checkerboard partial inherited exclusion (not a K4 run)**
+
+Exact run start/end unknown; date-only record: 2026-12-11 (date statement; not a run timestamp); original date statement: 2026-12-11 UTC; documentation and scope audit.
+
+Type: documentation and scope audit. Outcome: 144 even/even descriptions excluded by retained AZ parity; 481 unclassified; no K4 run
+
+Source: [canonical experiment log](../../research/EXPERIMENTS.md).
+
+- Date: 2026-12-11 UTC; documentation and scope audit.
+- [Proof and bounds](../../research/s17-checkerboard-partial-inherited-exclusion-v1/README.md): 144 even/even descriptions excluded by retained AZ parity; 481 unclassified; no K4 run.
+- Exact pointwise parity identity and independent five-site synthetic checks; no target replay. The annex target tally does not change.
+
+Related files: [research/s17-checkerboard-partial-inherited-exclusion-v1/README.md](../../research/s17-checkerboard-partial-inherited-exclusion-v1/README.md).
+
+## LOG-39C7F8E1D0
+
+**S26 — clipped-counter fixed-point partial inherited exclusion (not a K4 run)**
+
+Exact run start/end unknown; date-only record: 2026-12-11 (date statement; not a run timestamp); original date statement: 2026-12-11 UTC; documentation and scope audit.
+
+Type: documentation and scope audit. Outcome: 153 fixed-offset descriptions excluded by the retained aligned fixed point; 81 unclassified; no K4 run
+
+Source: [canonical experiment log](../../research/EXPERIMENTS.md).
+
+- Date: 2026-12-11 UTC; documentation and scope audit.
+- [Proof and bounds](../../research/s26-fixed-point-partial-inherited-exclusion-v1/README.md): 153 fixed-offset descriptions excluded by the retained aligned fixed point; 81 unclassified; no K4 run.
+- Exact signed-state bound and nonzero-offset check; no target evaluation or replay. The annex target tally does not change.
+
+Related files: [research/s26-fixed-point-partial-inherited-exclusion-v1/README.md](../../research/s26-fixed-point-partial-inherited-exclusion-v1/README.md).

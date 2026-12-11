@@ -1621,3 +1621,15 @@ The public six-file packet contains paraphrases, exclusions, metadata and static
 - Date: 2026-12-11 UTC; documentation and scope audit.
 - [Proof and bounds](s30-projective-short-period-exclusion-v1/README.md): 2,439,750 descriptions excluded by retained AZ periods 1–26; 13,310,500 unclassified; no K4 run.
 - Bounded projective count independently agreed with the full finite-state permutation count, with no target data. The annex target tally does not change.
+
+## S17 — checkerboard partial inherited exclusion (not a K4 run)
+
+- Date: 2026-12-11 UTC; documentation and scope audit.
+- [Proof and bounds](s17-checkerboard-partial-inherited-exclusion-v1/README.md): 144 even/even descriptions excluded by retained AZ parity; 481 unclassified; no K4 run.
+- Exact pointwise parity identity and independent five-site synthetic checks; no target replay. The annex target tally does not change.
+
+## S26 — clipped-counter fixed-point partial inherited exclusion (not a K4 run)
+
+- Date: 2026-12-11 UTC; documentation and scope audit.
+- [Proof and bounds](s26-fixed-point-partial-inherited-exclusion-v1/README.md): 153 fixed-offset descriptions excluded by the retained aligned fixed point; 81 unclassified; no K4 run.
+- Exact signed-state bound and nonzero-offset check; no target evaluation or replay. The annex target tally does not change.

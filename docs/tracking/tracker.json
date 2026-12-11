@@ -6095,6 +6095,54 @@
       ],
       "receipt_paths": [],
       "original_entry": "- Date: 2026-12-11 UTC; documentation and scope audit.\n- [Proof and bounds](s30-projective-short-period-exclusion-v1/README.md): 2,439,750 descriptions excluded by retained AZ periods 1–26; 13,310,500 unclassified; no K4 run.\n- Bounded projective count independently agreed with the full finite-state permutation count, with no target data. The annex target tally does not change."
+    },
+    {
+      "record_id": "LOG-C8675C84C5",
+      "experiment_ids": [],
+      "title": "S17 — checkerboard partial inherited exclusion (not a K4 run)",
+      "categories": [
+        "documentation and scope audit"
+      ],
+      "outcome": "144 even/even descriptions excluded by retained AZ parity; 481 unclassified; no K4 run",
+      "classification_basis": "Exact pointwise parity identity and independent five-site synthetic checks; no target replay.",
+      "source": "research/EXPERIMENTS.md",
+      "recorded_date_statement": "2026-12-11 UTC; documentation and scope audit.",
+      "date_only": {
+        "date": "2026-12-11",
+        "precision": "day",
+        "source": "date statement",
+        "not_a_run_timestamp": true
+      },
+      "timestamps": [],
+      "links": [
+        "research/s17-checkerboard-partial-inherited-exclusion-v1/README.md"
+      ],
+      "receipt_paths": [],
+      "original_entry": "- Date: 2026-12-11 UTC; documentation and scope audit.\n- [Proof and bounds](s17-checkerboard-partial-inherited-exclusion-v1/README.md): 144 even/even descriptions excluded by retained AZ parity; 481 unclassified; no K4 run.\n- Exact pointwise parity identity and independent five-site synthetic checks; no target replay. The annex target tally does not change."
+    },
+    {
+      "record_id": "LOG-39C7F8E1D0",
+      "experiment_ids": [],
+      "title": "S26 — clipped-counter fixed-point partial inherited exclusion (not a K4 run)",
+      "categories": [
+        "documentation and scope audit"
+      ],
+      "outcome": "153 fixed-offset descriptions excluded by the retained aligned fixed point; 81 unclassified; no K4 run",
+      "classification_basis": "Exact signed-state bound and nonzero-offset check; no target evaluation or replay.",
+      "source": "research/EXPERIMENTS.md",
+      "recorded_date_statement": "2026-12-11 UTC; documentation and scope audit.",
+      "date_only": {
+        "date": "2026-12-11",
+        "precision": "day",
+        "source": "date statement",
+        "not_a_run_timestamp": true
+      },
+      "timestamps": [],
+      "links": [
+        "research/s26-fixed-point-partial-inherited-exclusion-v1/README.md"
+      ],
+      "receipt_paths": [],
+      "original_entry": "- Date: 2026-12-11 UTC; documentation and scope audit.\n- [Proof and bounds](s26-fixed-point-partial-inherited-exclusion-v1/README.md): 153 fixed-offset descriptions excluded by the retained aligned fixed point; 81 unclassified; no K4 run.\n- Exact signed-state bound and nonzero-offset check; no target evaluation or replay. The annex target tally does not change."
     }
   ],
   "receipts": [

@@ -1,0 +1,9 @@
+# S17: the retained AZ parity result excludes 144 checkerboard settings
+
+**Disposition (2026-12-11 UTC): partial inherited exclusion.** All 144 even/even coefficient pairs are excluded. The other 481 of the 625 frozen descriptions remain unclassified by this argument, not compatible. No new target run or replay.
+
+The [S17 / N100-017 specification](https://github.com/reggiechan74/kryptos-k4/blob/c8d15005386ae0534d76eba9dbc066ebf4f6aec4/research/next-100-hypotheses-20261101/structural.md#n100-017) uses a fixed AZ path and two passes, even sites first and odd sites second. An updated site adds one coefficient (λ for evens, μ for odds) times the product of its neighbors modulo 26. A missing neighbor has value 1. Both coefficients range from 1 to 25.
+
+When both coefficients are even, neither pass can change the parity at any site. Every adjacent pair, at either origin, therefore projects to the identity on its AZ parity pair, irrespective of surrounding inputs. The [retained AZ digraph parity contradictions](https://github.com/reggiechan74/kryptos-k4/blob/3e2adf270e56ee783a8d06a7c195a2d8f88d96d2/research/AFFINE-DIGRAPH-PARITY-BOUNDARY.md) (blob b5c4c2e0dd15dc4c710eee9d596abb6ce247f5d7) reject a fixed parity mapping at either pair origin. There are 12 even choices for each coefficient. This does not move the frozen checkerboard origin.
+
+Independent direct modulo-26 and modulo-2 computations agreed on all 128 synthetic five-site cases (the 32 binary inputs and coefficient representatives 1/2). In each of the three other coefficient-parity classes, an outside-neighbor change can alter a pair's output while the pair's input parity stays fixed: for zero-based pair (2,3) with both input bits 1, change site 1 if λ is odd, or site 4 if λ is even and μ odd. That defeats a universal isolated-pair transfer, not any particular K4 fit. No broader cellular-automaton exclusion or new target evidence is claimed.
