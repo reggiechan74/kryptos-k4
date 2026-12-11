@@ -20,6 +20,12 @@ The [November 25–26 journal](https://tutankhamun.griffith.ox.ac.uk/journals-an
 
 A corner and a breach alone do not pick a unique object in the source story. The full ordered sequence selects 013 among these three candidates. This is a documented known-answer comparison, not a blind test or a claim that Kryptos has corresponding layers. The [lecture notes](https://tutankhamun.griffith.ox.ac.uk/miscellaneous/taa-i12/taa-i1208recto) describe an initial use of a lighted candle to check conditions before widening and a second use to see inside afterward. K3 retains the viewing action, not the preliminary check. Neither establishes an illumination sequence for the sculpture.
 
+## Matched narrative control: an instruction inside the story
+
+The [GSA catalogue for Sanborn’s later *Indian Run*](https://art.gsa.gov/objects/22531/indian-run) translates an imperative spoken inside the inscribed Onondaga account: “Observe what I do to complete the matter.” The speaker then bundles arrows. The imperative and detailed sequence have an addressee and action inside that account. The catalogue does not assign the present-day visitor the arrow-bundling action at the sculpture. A literal instruction can therefore appear in a Sanborn inscription without being an instruction to operate the artwork. This is a comparison, not a claim of shared construction or encoding.
+
+For the Carter cue, first require evidence that assigns Carter’s action to the solver, not merely evidence identifying which barrier Carter opened. Applying the rule “reenact the depicted action” to *Indian Run* would falsely promote its narrated arrow-bundling scene; the existence of an imperative or an ordered sequence cannot be that evidence by itself.
+
 ## What the puzzle would have to specify
 
 A cover, its viewing face and upright reference, a surface or layer behind it, and the opening that connects them. The [CIA's description](https://www.cia.gov/legacy/headquarters/kryptos-sculpture/) specifically identifies the rear as the reading face **of the alphabet chart**; it does not select the viewing side for this K3 cue or order us to reverse K4. That real difference between parts of the work makes it unsafe to choose a face after the result. Existing carved-row reversal tests and integer fold/slide work do not establish this physical aperture or its registration.
