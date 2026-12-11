@@ -1603,3 +1603,9 @@ The public six-file packet contains paraphrases, exclusions, metadata and static
 - Date: 2026-12-10 UTC; documentation and scope audit.
 - [Proof and synthetic controls](s05-hysteresis-inherited-exclusion-v1/README.md): both state multipliers preserve the same symbol parity plus a fixed offset, so the retained same-AZ parity contradictions cover both starting states and all 26 offsets.
 - No K4 input, target execution or replay. The annex remains three target tests, 97 target-unrun.
+
+## S24 — rational pair scattering partial inherited exclusion (not a K4 run)
+
+- Date: 2026-12-11 UTC; documentation and scope audit.
+- [Proof and synthetic checks](s24-adler-partial-inherited-exclusion-v1/README.md): both branches yield a fixed AZ parity swap for even parameters, so a retained same-origin contradiction excludes all 12. The 13 odd parameters require independent branch or output-bit evidence and remain unresolved.
+- No K4 input, target execution, or archived replay; no change to the original annex tally.

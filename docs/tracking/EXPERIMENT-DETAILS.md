@@ -2888,3 +2888,19 @@ Source: [canonical experiment log](../../research/EXPERIMENTS.md).
 - No K4 input, target execution or replay. The annex remains three target tests, 97 target-unrun.
 
 Related files: [research/s05-hysteresis-inherited-exclusion-v1/README.md](../../research/s05-hysteresis-inherited-exclusion-v1/README.md).
+
+## LOG-7E0091FD9C
+
+**S24 — rational pair scattering partial inherited exclusion (not a K4 run)**
+
+Exact run start/end unknown; date-only record: 2026-12-11 (date statement; not a run timestamp); original date statement: 2026-12-11 UTC; documentation and scope audit.
+
+Type: documentation and scope audit. Outcome: 12 exact even parameters excluded by retained AZ parity evidence; 13 odd unresolved; no K4 run
+
+Source: [canonical experiment log](../../research/EXPERIMENTS.md).
+
+- Date: 2026-12-11 UTC; documentation and scope audit.
+- [Proof and synthetic checks](../../research/s24-adler-partial-inherited-exclusion-v1/README.md): both branches yield a fixed AZ parity swap for even parameters, so a retained same-origin contradiction excludes all 12. The 13 odd parameters require independent branch or output-bit evidence and remain unresolved.
+- No K4 input, target execution, or archived replay; no change to the original annex tally.
+
+Related files: [research/s24-adler-partial-inherited-exclusion-v1/README.md](../../research/s24-adler-partial-inherited-exclusion-v1/README.md).

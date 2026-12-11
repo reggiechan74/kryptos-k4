@@ -6023,6 +6023,30 @@
       ],
       "receipt_paths": [],
       "original_entry": "- Date: 2026-12-10 UTC; documentation and scope audit.\n- [Proof and synthetic controls](s05-hysteresis-inherited-exclusion-v1/README.md): both state multipliers preserve the same symbol parity plus a fixed offset, so the retained same-AZ parity contradictions cover both starting states and all 26 offsets.\n- No K4 input, target execution or replay. The annex remains three target tests, 97 target-unrun."
+    },
+    {
+      "record_id": "LOG-7E0091FD9C",
+      "experiment_ids": [],
+      "title": "S24 — rational pair scattering partial inherited exclusion (not a K4 run)",
+      "categories": [
+        "documentation and scope audit"
+      ],
+      "outcome": "12 exact even parameters excluded by retained AZ parity evidence; 13 odd unresolved; no K4 run",
+      "classification_basis": "Exact partial inheritance with independently checked synthetic coordinate oracle; no target evaluation or replay.",
+      "source": "research/EXPERIMENTS.md",
+      "recorded_date_statement": "2026-12-11 UTC; documentation and scope audit.",
+      "date_only": {
+        "date": "2026-12-11",
+        "precision": "day",
+        "source": "date statement",
+        "not_a_run_timestamp": true
+      },
+      "timestamps": [],
+      "links": [
+        "research/s24-adler-partial-inherited-exclusion-v1/README.md"
+      ],
+      "receipt_paths": [],
+      "original_entry": "- Date: 2026-12-11 UTC; documentation and scope audit.\n- [Proof and synthetic checks](s24-adler-partial-inherited-exclusion-v1/README.md): both branches yield a fixed AZ parity swap for even parameters, so a retained same-origin contradiction excludes all 12. The 13 odd parameters require independent branch or output-bit evidence and remain unresolved.\n- No K4 input, target execution, or archived replay; no change to the original annex tally."
     }
   ],
   "receipts": [

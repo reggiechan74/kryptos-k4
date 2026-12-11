@@ -1141,6 +1141,14 @@
       ],
       "outcome": "All 52 exact S05 parameter descriptions excluded by retained AZ parity evidence; no new K4 run",
       "basis": "Exact common parity projection, with synthetic checks and independent verification; no target replay."
+    },
+    "LOG-7E0091FD9C": {
+      "title": "S24 \u2014 rational pair scattering partial inherited exclusion (not a K4 run)",
+      "categories": [
+        "documentation and scope audit"
+      ],
+      "outcome": "12 exact even parameters excluded by retained AZ parity evidence; 13 odd unresolved; no K4 run",
+      "basis": "Exact partial inheritance with independently checked synthetic coordinate oracle; no target evaluation or replay."
     }
   }
 }
